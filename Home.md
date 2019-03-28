@@ -13,4 +13,5 @@
 > Для конвертации файлов в форматы azw3, mobi, epub, kepub и отправки по email (Send to Kindle) необходимо установить программу [fb2converter](https://github.com/rupor-github/fb2converter/releases/latest) и сделать соответствующие настройки Libro.
 
 [[1. Установка программы]]
+
 [[2. Настройка программы]]
